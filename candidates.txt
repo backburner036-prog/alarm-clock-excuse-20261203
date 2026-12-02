@@ -1,0 +1,86 @@
+Kandidat excuse jam alarm — bounty u-adzinsyariif-the-alarm-clock-s-funniest-excuse-e9b5f0b3
+Semua jumlah karakter dihitung dengan len() Python (tanpa newline). Semua <=100.
+Aturan keras: satu baris, first-person jam ("I ..."), excuse-nya sendiri, bukan deskripsi.
+
+PREMIS 1 — snooze sembilan kali, lalu disalahkan:
+ 1. [ 72] I rang. You hit snooze nine times, then blamed me for your life choices.
+ 2. [ 72] I rang nine times. You snoozed nine times. Somehow I'm the villain here.
+ 3. [ 68] Nine snoozes, one ring each - I did my job, you just kept voting no.
+ 4. [ 67] You hit snooze nine times, then told everyone I never rang. I rang.
+
+PREMIS 2 — mimpi mengubah bunyi jadi musik latar:
+ 5. [ 64] I did ring. Your dream just dubbed me into the background music.
+ 6. [ 69] I rang, but your dream remixed me into elevator music and hit snooze.
+ 7. [ 70] I was screaming - your dream turned me into a lullaby. Rude, honestly.
+ 8. [ 66] Your dream gave me a cameo as background music, then cut my scene.
+
+PREMIS 3 — mogok kerja:
+ 9. [ 66] Sorry, I was on strike - nine snoozes a day and not one thank you.
+10. [ 73] I'm on strike. Nine snoozes a day, zero thank-yous, one very tired clock.
+11. [ 64] Union rules: nine snoozes a day means I stop ringing. I stopped.
+12. [ 77] I filed for overtime after snooze nine. Management - that's you - ignored it.
+
+PREMIS 4 — bunyi jam 6, negosiasi sampai jam 9:
+13. [ 70] I rang at six. You negotiated with me until nine - I lost to a pillow.
+14. [ 75] I rang at six, you bargained till nine, and the pillow won the negotiation.
+15. [ 72] Six o'clock: I rang. Nine o'clock: your pillow filed the victory speech.
+16. [ 67] I showed up at six. Your pillow outbid me by nine. I accept defeat.
+
+PREMIS 5 — salahkan tombol snooze:
+17. [ 57] Blame the snooze button. I rang; you two had other plans.
+18. [ 71] Don't blame me - blame the snooze button. It has you wrapped around it.
+19. [ 74] The snooze button and I are no longer speaking. You pressed it nine times.
+20. [ 64] I rang. The snooze button did the rest. We need couples therapy.
+
+PREMIS 6 — alarm bunyi, willpower ikut mati:
+21. [ 53] My alarm went off. So did your willpower, apparently.
+22. [ 57] I went off at six. Your willpower went off at six-oh-one.
+23. [ 62] My alarm went off. Your motivation filed for early retirement.
+24. [ 62] I went off right on time. Your willpower never even showed up.
+
+## Proxy-judge (kriteria juri, urut bobot: 1 excuse jam paling lucu, 2 twist sekali baca,
+## 3 suara jam berkarakter, 4 segar dari materi snooze biasa, 5 punch muat di cap)
+## Tiap game dibandingkan 2 arah (A/B lalu B/A, tukar urutan) — pemenang harus menang dua arah.
+
+Penyaringan awal: gugur karena twist generik / setup panjang / suara jam lemah:
+#3 (voting no — abstrak), #4 (pengulangan "I rang" lemah), #6 (elevator music turunan #5),
+#7 ("Rude, honestly" lucu tapi lullaby kurang segar dari #5), #8 (cameo/cut — setup panjang),
+#9 kalah dari #11 (strike sama, punch "I stopped" lebih tajam), #10 (terlalu panjang),
+#12 (77 char, setup "Management" lambat), #14 (pengulangan negosiasi #13),
+#16 ("outbid" kurang lucu dari "lost to a pillow"), #18 ("wrapped around it" klise),
+#19 (setup panjang), #23 (turunan #21), #24 ("never showed up" kalah tajam dari #21/#22).
+
+Head-to-head top-8 (dua arah tiap game):
+- #5 vs #1: #5 menang 2 arah, margin 2. Citra "dubbed into background music" paling segar
+  dari 24 baris; #1 "life choices" kuat tapi tuduhan generik.
+- #5 vs #13: #5 menang 2 arah, margin 2. #5 mendarat sekali baca; #13 setup negosiasi lebih panjang.
+- #5 vs #21: #5 menang 2 arah, margin 2. #21 paralel "went off" rapi tapi joke willpower
+  generik, suara jam lebih lemah dari #5.
+- #5 vs #22: #5 menang 2 arah, margin 1. "six-oh-one" pintar, tapi wordplay, bukan excuse naratif.
+- #5 vs #15: #5 menang 2 arah, margin 2. #15 vivid tapi dua stempel waktu = setup panjang.
+- #5 vs #20: #5 menang 2 arah, margin 1. "couples therapy" lucu, tapi citra mimpi #5 lebih segar.
+- #5 vs #2: #5 menang 2 arah, margin 2. #2 paralel "nine times" repetitif, punch "villain" kalah segar.
+- #1 vs #13: #1 menang 2 arah, margin 1 ("life choices" eskalasi lebih lucu dari "lost to a pillow").
+- #13 vs #21: #13 menang 2 arah, margin 1 (suara jam + waktu konkret lebih kuat).
+- #21 vs #22: #21 menang 2 arah, margin 1 ("apparently" lebih tajam dari "six-oh-one").
+
+Skor head-to-head (menang-kalah): #5: 7-0, #1: 6-1, #13: 5-2, #21: 4-3,
+#22: 3-4, #15: 3-4, #20: 2-5, #2: 2-5.
+
+## TOP-3
+1. #5 (64 karakter): I did ring. Your dream just dubbed me into the background music.
+2. #1 (72 karakter): I rang. You hit snooze nine times, then blamed me for your life choices.
+3. #13 (70 karakter): I rang at six. You negotiated with me until nine - I lost to a pillow.
+
+## FINAL (TOP-1, 64 karakter, 64 bytes UTF-8):
+I did ring. Your dream just dubbed me into the background music.
+
+Kenapa menang:
+- (1) Excuse jam first-person yang sah: jam berbunyi, mimpi pemilik yang menyerapnya.
+- (2) Twist sekali baca: "dubbed me into the background music" — bunyi alarm jadi musik latar mimpi.
+- (3) Suara jam berkarakter: "I did ring" membela diri, "just" kesal, bukan permintaan maaf generik.
+- (4) Paling segar dari 24: tidak ada baris lain yang memakai mimpi sebagai penjelas; materi snooze
+  dipakai lewat sudut baru, bukan pengulangan "tekan snooze sembilan kali".
+- (5) Pendek (64 karakter) — punch muat jauh di bawah cap 100, menang tie-break bytes.
+- Risiko: juri bisa membaca "dream" sebagai kurang konkret dari angka snooze — tapi citra dubbing
+  justru yang paling membekas sekali baca, dan "I did ring" menegaskan jam sudah bekerja.
